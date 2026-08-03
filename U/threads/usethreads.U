@@ -53,7 +53,6 @@
 ?C:USE_REENTRANT_API:
 ?C:	This symbol, if defined, indicates that Perl should
 ?C:	try to use the various _r versions of library functions.
-?C:	This is extremely experimental.
 ?C:.
 ?H:#$useithreads	USE_ITHREADS		/**/
 ?H:#$usethreads		USE_THREADS		/**/
